@@ -4,11 +4,6 @@
 **Role:** Trainee, Client Success
 **Institution:** KIT - Kalaignarkarunanidhi Institute of Technology, Coimbatore
 
-**Assumptions I've made (stated up front):**
-- Hardware is already at all 15 outlets and the software is production-ready, as the case says.
-- Each outlet has 2 to 4 kiosks and an outlet manager plus counter staff.
-- VirtuBox has a tech/support team I can escalate to, and a Product team that takes feedback.
-- Day 1 of the 30 days starts from the kickoff call.
 
 ---
 
